@@ -41,6 +41,7 @@
     git-wt # git worktreeを便利に操作するツール
     socat # 汎用ネットワークツール（ポート転送・プロキシなど）
     go-task # タスクランナー（Makefile代替・Go製）
+    ansible
 
     # ----- Programing languages -----
     go # Goプログラミング言語

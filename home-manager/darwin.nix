@@ -36,6 +36,7 @@
       "discord"
       "microsoft-teams"
       "cloudflare-warp"
+      "tailscale-app"
     ];
   };
 
